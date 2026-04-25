@@ -13,14 +13,14 @@ public class Main {
 
        
         miBiblioteca.agregarLibro(new Libro("El Señor de los Anillos", "Tolkien", 1954));
-        miBiblioteca.agregarLibro(new Libro("Cien Años de Soledad", "García Márquez", 1967));
-        miBiblioteca.agregarLibro(new Libro("Principios de Programación", "Alexander", 2024));
+        miBiblioteca.agregarLibro(new Libro("Cien Años de Soledad", "Garcia Marquez", 1967));
+        miBiblioteca.agregarLibro(new Libro("Principios de Programacion", "Alexander", 2024));
 
        
         System.out.println("Intentando agregar un libro con datos incorrectos...");
         try {
            
-            Libro libroMalo = new Libro("Libro Fantasma", "Anónimo", 0);
+            Libro libroMalo = new Libro("Libro Fantasma", "Anonimo", 0);
             miBiblioteca.agregarLibro(libroMalo);
         } catch (IllegalArgumentException e) {
             
@@ -30,9 +30,9 @@ public class Main {
         
         System.out.println("\n--- LISTADO DE LIBROS EN LA BIBLIOTECA ---");
         for (Libro l : miBiblioteca.obtenerLibros()) {
-            System.out.println("Título: " + l.getTitulo() + 
+            System.out.println("Titulo: " + l.getTitulo() + 
                                " | Autor: " + l.getAutor() + 
-                               " | ¿Es Antiguo? " + (l.esAntiguo() ? "SÍ" : "NO"));
+                               " | ¿Es Antiguo? " + (l.esAntiguo() ? "SI" : "NO"));
         }
 
      
