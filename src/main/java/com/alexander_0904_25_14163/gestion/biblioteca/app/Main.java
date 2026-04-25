@@ -35,6 +35,7 @@ public class Main {
                                " | ¿Es Antiguo? " + (l.esAntiguo() ? "SI" : "NO"));
         }
 
+        
      
         System.out.println("\nBuscando el libro 'Cien Años de Soledad'...");
         Libro resultado = miBiblioteca.buscarPorTitulo("Cien Años de Soledad");
