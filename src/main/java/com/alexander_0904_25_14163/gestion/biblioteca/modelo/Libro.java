@@ -13,6 +13,7 @@ public class Libro {
     
     public Libro(String titulo, String autor, int yearPublicacion) {
         if (titulo == null || titulo.isEmpty()) {
+            
             throw new IllegalArgumentException("El título no puede estar vacío");
         }
         if (autor == null || autor.isEmpty()) {
